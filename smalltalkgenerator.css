@@ -214,3 +214,19 @@ a {
 	.bubble::after { height: 1.25rem; }
 	#generateButton { padding-block: 0.7rem; }
 }
+
+/* Center everything */
+.page { text-align: center; }
+
+.why {
+	grid-template-columns: 1fr;
+	justify-items: center;
+}
+
+.why > div { max-width: 40rem; }
+
+.bubble::after,
+.bubble.reply::after {
+	left: calc(50% - 1.25rem);
+	right: auto;
+}
