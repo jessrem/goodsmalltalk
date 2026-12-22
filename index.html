@@ -1,50 +1,54 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
 	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<title>Random Weird Small Talk Generator</title>
+	<meta name="description" content="Bored at a party? Got nothing to say? Generate weird small talk.">
 
-	<meta name="viewport" content="width=device-width">
+	<!-- Colors the phone's browser bar to match the page -->
+	<meta name="theme-color" content="#ff8a57">
 
-	<link rel="stylesheet" href="smalltalkgenerator.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 
-	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700|Roboto+Slab:300,400,500,700&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Roboto:300,400&display=swap" rel="stylesheet">
-
-
-<!-- Load c3.css -->
-
+	<link rel="stylesheet" href="smalltalk.css">
 </head>
 
 <body>
-<nav id="navHeader"></nav>
+	<nav id="navHeader"></nav>
 
-<div class="container">
+	<main class="page">
+		<!-- Everything in here fits on a phone screen without scrolling -->
+		<div class="first-screen">
+			<header class="intro">
+				<h1>Bored at a party? <br>Got nothing to say?</h1>
+				<h2>Generate weird small talk</h2>
+			</header>
 
-<div class="content">
-<div class="header"><h1>BORED AT A PARTY? <br> GOT NOTHING TO SAY?</h1>
-<h2>GENERATE WEIRD SMALL TALK</h2>
-</div>
+			<section class="generator" aria-label="Question generator">
+				<div class="bubble" id="bubble">
+					<!-- This question only shows if JavaScript is turned off -->
+					<div class="question" id="questionDisplay" aria-live="polite">How bad would it be if you didn’t have wrists?</div>
+				</div>
 
-<div id="questionDisplay">How bad would it be if you didn’t have wrists?</div>
+				<button type="button" id="generateButton">Generate a question</button>
+			</section>
+		</div>
 
+		<section class="why">
+			<h2>Why does this exist?</h2>
+			<div>
+				<p>Sometimes you get bored of normal small talk. You get tired of feeling like you don’t know what to say. You want to be more genuinely interested in your conversation partner’s response. Research shows* that asking weird, specific questions helps to establish stronger bonds quicker. View the full list of weird small talk questions <a href="listofquestions.html">here</a>.</p>
+				<p class="footnote">*citation needed</p>
+			</div>
+		</section>
+	</main>
 
-<div class="buttonWrapper"><button onclick="currentQuestion()">Generate a Question</button></div>
-
-
-<p class="why">WHY DOES THIS EXIST?</p>
-
-<p>Sometimes you get bored of normal small talk. You get tired of feeling like you don't know what to say. You want to be more genuinely interested in your conversation partner's response. Research shows* that asking weird, specific questions helps to establish stronger bonds quicker. View the full list of weird small talk questions <a href="listofquestions.html">here</a>.</p>
-
-<p>*citation needed</p>
-
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-<script src="smalltalkgenerator.js"></script>
-
-</div>
+	<script src="smalltalk.js"></script>
 </body>
+
 </html>
