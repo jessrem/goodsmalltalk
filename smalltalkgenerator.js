@@ -13,7 +13,7 @@ const questions = [
 "Pick an element - Earth, Wind, Fire, or Water?",
 "Who is the worst CEO of all time?",
 "Are peanut butter and Nutella in the same category?",
-"How many geese would have to be in this room before you left?",
+"The room you're in is slowly filling up with geese. How long before you leave?",
 "Which of your organs is most annoyed with you?",
 "How many ducks could you be responsible for before it affected your job?",
 "How many times could you meet the same guy before you'd admit you don't know his name?",
@@ -96,7 +96,7 @@ generateButton.addEventListener("click", () => {
 });
 
 // Always open with this question, then shuffle the rest
-const firstQuestion = "How many geese would have to be in this room before you left?";
+const firstQuestion = "The room you're in is slowly filling up with geese. How long before you leave?";
 deck = shuffle(questions.filter((question) => question !== firstQuestion));
 lastQuestion = firstQuestion;
 questionDisplay.textContent = firstQuestion;
