@@ -30,7 +30,7 @@ const questions = [
 "Growing up, what was your family's weirdest rule?",
 "What was your first email address or screenname?",
 "Growing up, which friend's house was the most fun?",
-"Which president has the smallest penis, probably?",
+"Which U.S. president had the smallest penis, probably?",
 "What flavor would you pick for your savory birthday cake?",
 "Which religion is the most scientifically accurate?",
 "What is your most woke and least woke opinion?",
