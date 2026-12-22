@@ -90,4 +90,8 @@ generateButton.addEventListener("click", () => {
 	popBubble();
 });
 
-nextQuestion(); // random question as soon as the page loads
+// Always open with this question, then shuffle the rest
+const firstQuestion = "How many geese would have to be in this room before you left?";
+deck = shuffle(questions.filter((question) => question !== firstQuestion));
+lastQuestion = firstQuestion;
+questionDisplay.textContent = firstQuestion;
