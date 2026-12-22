@@ -1,4 +1,4 @@
-# weird-small-talk-generator
+# good-small-talk-generator
 
 https://jessrem.github.io/good-small-talk-generator/
 
