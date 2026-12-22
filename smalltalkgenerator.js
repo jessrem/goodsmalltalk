@@ -22,7 +22,7 @@ const questions = [
 "What's your favorite conspiracy theory that you don't believe?",
 "What is the best form of taxation? The worst?",
 "What is the best extinct animal, and do you think they had it coming?",
-"Which century was the worst in history?",
+"Which century was probably the most annoying to live in?",
 "Which Disney villain would be the most chill as a roommate?",
 "Which planet has the best personality? The worst?",
 "Which month would you eliminate?",
