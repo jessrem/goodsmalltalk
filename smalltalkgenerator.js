@@ -23,7 +23,7 @@ const questions = [
 "What is the best form of taxation? The worst?",
 "What is the best extinct animal, and do you think they had it coming?",
 "Which century was the worst in history?",
-"Which Disney villian would be the most chill as a roommate?",
+"Which Disney villain would be the most chill as a roommate?",
 "Which planet has the best personality? The worst?",
 "Which month would you eliminate?",
 "What did you get in trouble for the most as a teenager?",
