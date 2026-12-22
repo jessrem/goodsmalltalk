@@ -10,7 +10,7 @@ const questions = [
 "Which Pokémon would you most want to own as a pet?", 
 "How bad would it be if you didn\’t have wrists?", 
 "You are dead. A witch is resurrecting you. What five items do you put on the pentagram?",
-"Earth, Wind, Fire, or Water?",
+"Pick an element - Earth, Wind, Fire, or Water?",
 "Who is the worst CEO of all time?",
 "Are peanut butter and Nutella in the same category?",
 "How many geese would have to be in this room before you left?",
@@ -20,9 +20,9 @@ const questions = [
 "What is the worst wedding theme?",
 "Which of the seven deadly sins do you most embody?",
 "What's your favorite conspiracy theory that you don't believe?",
-"What is your favorite and least favorite form of taxation?",
-"What is the best extinct animal, and do you think it had it coming?",
-"What is the worst century?",
+"What is the best form of taxation? The worst?",
+"What is the best extinct animal, and do you think they had it coming?",
+"Which century was the worst in history?",
 "Which Disney villian would be the most chill as a roommate?",
 "Which planet has the best personality? The worst?",
 "Which month would you eliminate?",
@@ -31,10 +31,15 @@ const questions = [
 "What was your first email address or screenname?",
 "Growing up, which friend's house was the most fun?",
 "Which U.S. president had the smallest penis, probably?",
-"What flavor would you pick for your savory birthday cake?",
+"What flavor would you pick for a savory birthday cake?",
 "Which religion is the most scientifically accurate?",
 "What is your most woke and least woke opinion?",
-"What is the most overrated skill to have?"
+"What is the most overrated skill to have?",
+"Would the world be better if everyone had to wear a name tag?",
+"What's your entrance song?",
+"Would you accept a universe where dogs can speak English but only to complain?",
+"Would the world be better if everyone had to switch jobs every year?",
+"Would you accept a universe where you never have to sleep, but everyone can see your browser history?"
 ];
 
 const questionDisplay = document.getElementById("questionDisplay");
